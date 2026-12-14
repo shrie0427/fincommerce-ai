@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Research papers and generated data
+data/documents/
+data/processed/
+data/qdrant_db/
+*.pdf
+*.npy
+
+# Operating system files
+.DS_Store
+
+# IDE settings
+.vscode/

@@ -1,0 +1,8 @@
+{
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "embedding_dimension": 384,
+    "number_of_embeddings": 1106,
+    "max_tokens": 512,
+    "normalized": true,
+    "dtype": "float32"
+}
